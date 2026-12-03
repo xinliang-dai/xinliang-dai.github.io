@@ -12,13 +12,13 @@
 #     - institution: University of Washington
 #       unit: Electrical and Computer Engineering
 
-- category: invited
-  year: 2027
-  date: "2027"
-  title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
-  status: Date to be confirmed
-  venues:
-    - institution: Huairou Laboratory
+# - category: invited
+#   year: 2027
+#   date: "2027"
+#   title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
+#   status: Date to be confirmed
+#   venues:
+#     - institution: Huairou Laboratory
 
 - category: invited
   year: 2026
