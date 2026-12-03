@@ -2,15 +2,15 @@
 # Hosts are confirmed by the CV, official event pages, or the author.
 # Months are included only where verified; otherwise date contains the year only.
 # Add slides with a /assets/slides/... path when a deck is available for that event.
-- category: invited
-  year: 2027
-  month: Jan
-  date: "2027-01"
-  title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
-  status: Upcoming
-  venues:
-    - institution: University of Washington
-      unit: Electrical and Computer Engineering
+# - category: invited
+#   year: 2027
+#   month: Jan
+#   date: "2027-01"
+#   title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
+#   status: Upcoming
+#   venues:
+#     - institution: University of Washington
+#       unit: Electrical and Computer Engineering
 
 - category: invited
   year: 2027

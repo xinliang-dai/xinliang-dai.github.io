@@ -3,11 +3,11 @@
 # Activities are drawn from the application CV and author-confirmed details.
 # Announce publications from 2025 onward; earlier conference entries are talks.
 # Record ongoing appointments, projects, and mentoring at their starting year.
-- year: 2027
-  month: Jan
-  date: "2027-01"
-  featured: true
-  details: 'Scheduled to give an invited seminar on structure-exploiting optimization for networked energy systems at the University of Washington’s Department of Electrical and Computer Engineering in January.'
+# - year: 2027
+#   month: Jan
+#   date: "2027-01"
+#   featured: true
+#   details: 'Scheduled to give an invited seminar on structure-exploiting optimization for networked energy systems at the University of Washington’s Department of Electrical and Computer Engineering in January.'
 
 - year: 2027
   details: 'Huairou Laboratory has invited me to speak on structure-exploiting optimization for networked energy systems. The date is to be confirmed.'
