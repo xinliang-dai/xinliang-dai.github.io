@@ -31,17 +31,17 @@
       date_label: Dec 7
       date: "2026-12-07"
       unit: Advanced Grid Modeling, Optimization and Analytics group
-      host: Dr. Feng Qiu
+      host: Feng Qiu
     - institution: Iowa State University
       date_label: Dec 8
       date: "2026-12-08"
       unit: Department of Electrical and Computer Engineering
-      host: Prof. Bai Cui
+      host: Bai Cui
     - institution: Illinois Institute of Technology
       date_label: Dec 9
       date: "2026-12-09"
       unit: Departments of Computer Science and Electrical and Computer Engineering
-      host: Prof. Minxuan Zhou
+      host: Minxuan Zhou
 
 - category: invited
   year: 2026
@@ -51,6 +51,7 @@
   venues:
     - institution: Massachusetts Institute of Technology (MIT)
       unit: Sun Group, Sloan School of Management
+      host: Andy Sun
 
 - category: invited
   year: 2026
@@ -60,8 +61,10 @@
   venues:
     - institution: Harvard University
       unit: Power and AI Initiative (PAI) Seminar
+      host: Le Xie
     - institution: Massachusetts Institute of Technology (MIT)
       unit: Energy Analytics Group, Laboratory for Information and Decision Systems (LIDS)
+      host: Audun Botterud
 
 - category: invited
   year: 2026
@@ -73,7 +76,7 @@
     - institution: Georgia Institute of Technology
       unit: AI Institute for Advances in Optimization (AI4OPT)
       location: Atlanta, GA
-      host: Prof. Pascal Van Hentenryck
+      host: Pascal Van Hentenryck
       url: https://www.ai4opt.org/news-events/ai4opt-seminar-series-xinliang-dai
 
 - category: invited
@@ -84,25 +87,25 @@
     - institution: The Chinese University of Hong Kong, Shenzhen (CUHK-Shenzhen)
       date_label: Jan 26
       date: "2026-01-26"
-      host: Prof. Li Qiu
+      host: Li Qiu
       url: https://ssemsc.cuhk.edu.cn/event/268
     - institution: The Hong Kong Polytechnic University (PolyU)
       date_label: Feb 3
       date: "2026-02-03"
       url: https://www.polyu.edu.hk/eee/news-and-events/events/2026/2026-02-03-research-talk-on-distributed-optimization-frameworks-for-large-scale-nonlinear/
-      host: Prof. Siqi Bu
+      host: Siqi Bu
     - institution: City University of Hong Kong (CityU)
       unit: Department of Data Science
       date_label: Feb 4
       date: "2026-02-04"
-      host: Prof. Zijun Zhang
+      host: Zijun Zhang
       url: https://www.ds.cityu.edu.hk/news-event/seminars/2526-semb/distributed-optimization-frameworks-for-large-scale-nonlinear-programming-in-power-systems
     - institution: The University of Hong Kong (HKU)
-      host: Prof. Tao Liu
+      host: Tao Liu
     - institution: The Chinese University of Hong Kong (CUHK)
-      host: Prof. Jie Huang
+      host: Jie Huang
     - institution: The Hong Kong University of Science and Technology (Guangzhou)
-      host: Prof. Danny Tsang
+      host: Danny Tsang
 
 - category: invited
   year: 2025
@@ -125,7 +128,7 @@
     - institution: Mines Paris-PSL
       unit: Centre Automatique et Systèmes
       location: Paris, France
-      host: Prof. François Pacaud
+      host: François Pacaud
 
 - category: invited
   year: 2023
@@ -136,7 +139,7 @@
     - institution: University of Freiburg
       unit: Systems Control and Optimization Laboratory
       location: Freiburg, Germany
-      host: Prof. Moritz Diehl
+      host: Moritz Diehl
       url: https://www.syscop.de/event/distributed-optimization-electric-power-system
 
 - category: invited
@@ -146,7 +149,7 @@
   venues:
     - institution: TransnetBW
       location: Stuttgart, Germany
-      host: Dr. Jochen Bammert
+      host: Jochen Bammert
 
 - category: conference
   year: 2026

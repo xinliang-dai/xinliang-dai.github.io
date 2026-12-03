@@ -3,7 +3,7 @@
 # Activities are drawn from the application CV and author-confirmed details.
 # Announce publications from 2025 onward; earlier conference entries are talks.
 # Record ongoing appointments, projects, and mentoring at their starting year.
-# For invited seminars, start with "Invited seminar at" and link the venue. Use the plural for multiple venues.
+# For invited seminars, start with "Invited seminar at" and link the seminar announcement when available. Use the plural for multiple venues.
 # - year: 2027
 #   month: Jan
 #   date: "2027-01"
@@ -17,7 +17,7 @@
   month: Dec
   date: "2026-12"
   featured: true
-  details: 'Invited seminars at [the Harvard SEAS Power and AI (PAI) Seminar Series](https://pai.seas.harvard.edu/Updates.html), [the Sun Group at MIT Sloan](https://sites.google.com/view/asunlab/), and [the Energy Analytics Group at MIT LIDS](https://botterud.mit.edu/).'
+  details: 'Invited seminars at the [Power and AI (PAI) Seminar Series at Harvard SEAS](https://pai.seas.harvard.edu/Updates.html) (hosted by Le Xie), the Sun Group at MIT Sloan (hosted by Andy Sun), and the Energy Analytics Group at MIT LIDS (hosted by Audun Botterud).'
 
 - year: 2026
   month: Dec
@@ -28,17 +28,17 @@
 - year: 2026
   month: Dec
   date: "2026-12-09"
-  details: 'Invited seminar at [Illinois Institute of Technology](https://www.iit.edu/) on structure-exploiting optimization for networked energy systems, scheduled for December 9 and hosted by Prof. Minxuan Zhou.'
+  details: 'Invited seminar at [Illinois Institute of Technology](https://www.iit.edu/) (hosted by Minxuan Zhou) on structure-exploiting optimization for networked energy systems, scheduled for December 9.'
 
 - year: 2026
   month: Dec
   date: "2026-12-08"
-  details: 'Invited seminar at [Iowa State University](https://www.iastate.edu/) on structure-exploiting optimization for networked energy systems, scheduled for December 8 and hosted by Prof. Bai Cui in the Department of Electrical and Computer Engineering.'
+  details: 'Invited seminar at [Iowa State University’s Department of Electrical and Computer Engineering](https://www.iastate.edu/) (hosted by Bai Cui) on structure-exploiting optimization for networked energy systems, scheduled for December 8.'
 
 - year: 2026
   month: Dec
   date: "2026-12-07"
-  details: 'Invited seminar at [Argonne National Laboratory](https://www.anl.gov/aet/advanced-grid-modeling) on structure-exploiting optimization for networked energy systems, scheduled for December 7 and hosted by Dr. Feng Qiu.'
+  details: 'Invited seminar at [Argonne National Laboratory](https://www.anl.gov/aet/advanced-grid-modeling) (hosted by Feng Qiu) on structure-exploiting optimization for networked energy systems, scheduled for December 7.'
 
 - year: 2026
   month: Nov
@@ -50,7 +50,7 @@
   month: Aug
   date: "2026-08"
   featured: true
-  details: 'Invited seminar at [Georgia Tech’s AI4OPT](https://www.ai4opt.org/news-events/ai4opt-seminar-series-xinliang-dai) on scalable distributed strategies for nonlinear optimization in power systems, hosted by Prof. Pascal Van Hentenryck.'
+  details: 'Invited seminar at [Georgia Tech’s AI4OPT](https://www.ai4opt.org/news-events/ai4opt-seminar-series-xinliang-dai) (hosted by Pascal Van Hentenryck) on scalable distributed strategies for nonlinear optimization in power systems.'
 
 - year: 2026
   month: Jul
@@ -62,18 +62,18 @@
 - year: 2026
   month: Feb
   date: "2026-02"
-  details: 'Invited seminar at [City University of Hong Kong](https://www.ds.cityu.edu.hk/news-event/seminars/2526-semb/distributed-optimization-frameworks-for-large-scale-nonlinear-programming-in-power-systems) on distributed optimization in power systems, hosted by Prof. Zijun Zhang.'
+  details: 'Invited seminar at [City University of Hong Kong](https://www.ds.cityu.edu.hk/news-event/seminars/2526-semb/distributed-optimization-frameworks-for-large-scale-nonlinear-programming-in-power-systems) (hosted by Zijun Zhang) on distributed optimization in power systems.'
 
 - year: 2026
   month: Feb
   date: "2026-02"
   featured: true
-  details: 'Invited seminar at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/eee/news-and-events/events/2026/2026-02-03-research-talk-on-distributed-optimization-frameworks-for-large-scale-nonlinear/) on distributed optimization in power systems, hosted by Prof. Siqi Bu.'
+  details: 'Invited seminar at [The Hong Kong Polytechnic University](https://www.polyu.edu.hk/eee/news-and-events/events/2026/2026-02-03-research-talk-on-distributed-optimization-frameworks-for-large-scale-nonlinear/) (hosted by Siqi Bu) on distributed optimization in power systems.'
 
 - year: 2026
   month: Jan
   date: "2026-01"
-  details: 'Invited seminar at [The Chinese University of Hong Kong, Shenzhen](https://ssemsc.cuhk.edu.cn/event/268) on distributed optimization in power systems, hosted by Prof. Li Qiu.'
+  details: 'Invited seminar at [The Chinese University of Hong Kong, Shenzhen](https://ssemsc.cuhk.edu.cn/event/268) (hosted by Li Qiu) on distributed optimization in power systems.'
 
 - year: 2026
   month: Jan
@@ -82,13 +82,13 @@
   source: https://publikationen.bibliothek.kit.edu/1000183390
 
 - year: 2026
-  details: 'Invited seminar at [The University of Hong Kong (HKU)](https://ece.hku.hk/events/20260129-1/) on distributed optimization in power systems, hosted by Prof. Tao Liu.'
+  details: 'Invited seminar at [The University of Hong Kong](https://ece.hku.hk/events/20260129-1/) (hosted by Tao Liu) on distributed optimization in power systems.'
 
 - year: 2026
-  details: 'Invited seminar at [The Chinese University of Hong Kong (CUHK)](https://www.mae.cuhk.edu.hk/~jhuang/) on distributed optimization in power systems, hosted by Prof. Jie Huang.'
+  details: 'Invited seminar at [The Chinese University of Hong Kong](https://www.mae.cuhk.edu.hk/~jhuang/) (hosted by Jie Huang) on distributed optimization in power systems.'
 
 - year: 2026
-  details: 'Invited seminar at [The Hong Kong University of Science and Technology (Guangzhou)](https://iott.hkust-gz.edu.cn/about/) on distributed optimization in power systems, hosted by Prof. Danny Tsang.'
+  details: 'Invited seminar at [The Hong Kong University of Science and Technology (Guangzhou)](https://iott.hkust-gz.edu.cn/about/) (hosted by Danny Tsang) on distributed optimization in power systems.'
 
 - year: 2026
   details: 'Served on the Posters Track Program Committee for ACM e-Energy.'
@@ -130,7 +130,7 @@
   details: 'Spent one month as a visiting researcher at the Centre Automatique et Systèmes, Mines Paris-PSL, working with Prof. François Pacaud.'
 
 - year: 2025
-  details: 'Invited seminar at [Mines Paris-PSL](https://www.minesparis.psl.eu/en/research/18-centers-5-departments/mathematics-systems/center-for-systems-and-control-cas/) on cooperative decision-making in power-system operations, hosted by Prof. François Pacaud.'
+  details: 'Invited seminar at [Mines Paris-PSL](https://www.minesparis.psl.eu/en/research/18-centers-5-departments/mathematics-systems/center-for-systems-and-control-cas/) (hosted by François Pacaud) on cooperative decision-making in power-system operations.'
 
 - year: 2025
   details: 'Began research on “Towards an Annual Transmission Outlook,” funded by Clean Grid Initiative, developing maximum-loadability screening and GPU-based Benders decomposition for energy-system planning (2025–2026).'
@@ -180,7 +180,7 @@
 - year: 2023
   month: Apr
   date: "2023-04"
-  details: 'Invited seminar at [the University of Freiburg](https://www.syscop.de/event/distributed-optimization-electric-power-system) on distributed optimization in the electric power system, hosted by Prof. Moritz Diehl.'
+  details: 'Invited seminar at [the University of Freiburg](https://www.syscop.de/event/distributed-optimization-electric-power-system) (hosted by Moritz Diehl) on distributed optimization in the electric power system.'
 
 - year: 2023
   details: 'Spent eight months as a visiting researcher in the Systems Control and Optimization Laboratory at the University of Freiburg, working with Prof. Moritz Diehl.'
@@ -198,7 +198,7 @@
   source: https://www.ifac-control.org/conferences/networked-systems-9th-necsys-2022
 
 - year: 2022
-  details: 'Invited seminar at [TransnetBW](https://www.transnetbw.de/en) in Stuttgart on data-preserving calculations using distributed Gauss-Newton algorithms, hosted by Dr. Jochen Bammert.'
+  details: 'Invited seminar at [TransnetBW](https://www.transnetbw.de/en) (hosted by Jochen Bammert) in Stuttgart on data-preserving calculations using distributed Gauss-Newton algorithms.'
 
 - year: 2022
   details: 'Began serving as co-PI of a €150,000 TransnetBW-funded project on distributed Shapley values for redispatch cost allocation, coordinating research and leading technical reporting in German (2022–2023).'
