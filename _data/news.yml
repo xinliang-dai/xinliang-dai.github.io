@@ -3,20 +3,34 @@
 # Activities are drawn from the application CV and author-confirmed details.
 # Announce publications from 2025 onward; earlier conference entries are talks.
 # Record ongoing appointments, projects, and mentoring at their starting year.
+- year: 2027
+  month: Jan
+  date: "2027-01"
+  featured: true
+  details: 'Scheduled to give an invited seminar on structure-exploiting optimization for networked energy systems at the University of Washington’s Department of Electrical and Computer Engineering in January.'
+
+- year: 2027
+  details: 'Huairou Laboratory has invited me to speak on structure-exploiting optimization for networked energy systems. The date is to be confirmed.'
+
 - year: 2026
   month: Dec
   date: "2026-12-09"
-  details: 'Scheduled to give “Two scalable distributed strategies for nonlinear optimization in power systems” at Illinois Institute of Technology’s Department of Computer Science on December 9, hosted by Prof. Minxuan Zhou.'
+  details: 'Scheduled to speak on structure-exploiting optimization for networked energy systems at Illinois Institute of Technology on December 9, hosted by Prof. Minxuan Zhou.'
 
 - year: 2026
   month: Dec
   date: "2026-12-08"
-  details: 'Scheduled to give “Two scalable distributed strategies for nonlinear optimization in power systems” at Iowa State University’s Department of Electrical and Computer Engineering on December 8, hosted by Prof. Bai Cui.'
+  details: 'Scheduled to speak on structure-exploiting optimization for networked energy systems at Iowa State University’s Department of Electrical and Computer Engineering on December 8, hosted by Prof. Bai Cui.'
 
 - year: 2026
   month: Dec
   date: "2026-12-07"
-  details: 'Scheduled to give “Two scalable distributed strategies for nonlinear optimization in power systems” at Argonne National Laboratory on December 7, hosted by Dr. Feng Qiu.'
+  details: 'Scheduled to speak on structure-exploiting optimization for networked energy systems at Argonne National Laboratory on December 7, hosted by Dr. Feng Qiu.'
+
+- year: 2026
+  month: Nov
+  date: "2026-11"
+  details: 'Spoke on distributed optimization in power systems at Harvard’s Power and AI Initiative and MIT’s Energy Analytics Group, and on structure-exploiting optimization for networked energy systems at MIT Sloan’s Sun Group.'
 
 - year: 2026
   month: Nov
@@ -60,6 +74,10 @@
   source: https://publikationen.bibliothek.kit.edu/1000183390
 
 - year: 2026
+  featured: true
+  details: 'Our paper “[Distributed AC optimal power flow: a scalable solution for large-scale problems](https://arxiv.org/abs/2503.24086)” was accepted by *IEEE Transactions on Power Systems*.'
+
+- year: 2026
   details: 'Gave an invited seminar at The University of Hong Kong (HKU) on distributed optimization in power systems, hosted by Prof. Tao Liu.'
 
 - year: 2026
@@ -90,6 +108,11 @@
   date: "2025-06"
   details: 'Joined Princeton University’s ZERO Lab as a Postdoctoral Research Associate.'
   source: https://orcid.org/0000-0001-8669-7942
+
+- year: 2025
+  month: May
+  date: "2025-05"
+  details: 'Gave invited seminars on distributed optimization algorithms for nonlinear programming in power systems at Tsinghua University’s Shenzhen International Graduate School, South China University of Technology, and Fuzhou University.'
 
 - year: 2025
   month: Mar

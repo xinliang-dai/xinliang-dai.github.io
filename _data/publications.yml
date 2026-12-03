@@ -53,7 +53,7 @@
   arxiv: "https://arxiv.org/abs/2603.29867"
 
 - id: r2
-  category: working
+  category: journal
   selected: true
   title: "Distributed AC optimal power flow: a scalable solution for large-scale problems"
   authors:
@@ -63,10 +63,9 @@
     - Colin N. Jones
     - Moritz Diehl
     - Veit Hagenmeyer
-  venue: "Preprint"
-  review_venue: "IEEE Transactions on Power Systems"
-  review_status: "Under 3rd-round review"
-  year: 2025
+  venue: "IEEE Transactions on Power Systems"
+  review_status: "Accepted"
+  year: 2026
   arxiv: "https://arxiv.org/abs/2503.24086"
 
 - id: j1

@@ -3,10 +3,28 @@
 # Months are included only where verified; otherwise date contains the year only.
 # Add slides with a /assets/slides/... path when a deck is available for that event.
 - category: invited
+  year: 2027
+  month: Jan
+  date: "2027-01"
+  title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
+  status: Upcoming
+  venues:
+    - institution: University of Washington
+      unit: Electrical and Computer Engineering
+
+- category: invited
+  year: 2027
+  date: "2027"
+  title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
+  status: Date to be confirmed
+  venues:
+    - institution: Huairou Laboratory
+
+- category: invited
   year: 2026
   month: Dec
   date: "2026-12-09"
-  title: "Two scalable distributed strategies for nonlinear optimization in power systems"
+  title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
   status: Upcoming
   venues:
     - institution: Argonne National Laboratory
@@ -22,8 +40,28 @@
     - institution: Illinois Institute of Technology
       date_label: Dec 9
       date: "2026-12-09"
-      unit: Department of Computer Science
+      unit: Departments of Computer Science and Electrical and Computer Engineering
       host: Prof. Minxuan Zhou
+
+- category: invited
+  year: 2026
+  month: Nov
+  date: "2026-11"
+  title: "Structure-exploiting optimization for networked energy systems: distributed optimization, nonlinear flexibility aggregation, and conic relaxations"
+  venues:
+    - institution: Massachusetts Institute of Technology (MIT)
+      unit: Sun Group, Sloan School of Management
+
+- category: invited
+  year: 2026
+  month: Nov
+  date: "2026-11"
+  title: "Two scalable distributed strategies for nonlinear optimization in power systems"
+  venues:
+    - institution: Harvard University
+      unit: Power and AI Initiative (PAI) Seminar
+    - institution: Massachusetts Institute of Technology (MIT)
+      unit: Energy Analytics Group, Laboratory for Information and Decision Systems (LIDS)
 
 - category: invited
   year: 2026
@@ -65,6 +103,19 @@
       host: Prof. Jie Huang
     - institution: The Hong Kong University of Science and Technology (Guangzhou)
       host: Prof. Danny Tsang
+
+- category: invited
+  year: 2025
+  month: May
+  date: "2025-05"
+  title: "Distributed optimization algorithms for nonlinear programming in power systems"
+  venues:
+    - institution: Tsinghua University
+      unit: Shenzhen International Graduate School (SIGS)
+    - institution: South China University of Technology
+      unit: School of Electric Power Engineering
+    - institution: Fuzhou University
+      unit: College of Computer Science and Technology
 
 - category: invited
   year: 2025
