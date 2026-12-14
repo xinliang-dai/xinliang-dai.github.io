@@ -15,6 +15,12 @@
 
 - year: 2026
   month: Dec
+  date: "2026-12-09"
+  featured: true
+  details: 'Invited seminars at [Argonne National Laboratory’s CEEESA](https://www.anl.gov/aet/advanced-grid-modeling) (hosted by Feng Qiu), [Iowa State University’s Power Seminar](https://www.ece.iastate.edu/seminars-and-events/power-seminar-with-xinliang-dai/) (hosted by Bai Cui), and [Illinois Institute of Technology’s CS and ECE departments](https://www.iit.edu/) (hosted by Minxuan Zhou) on structure-exploiting optimization for networked energy systems.'
+
+- year: 2026
+  month: Dec
   date: "2026-12"
   featured: true
   details: 'Invited seminars at the [Power and AI (PAI) Seminar Series at Harvard SEAS](https://pai.seas.harvard.edu/Updates.html) (hosted by Le Xie), the Sun Group at MIT Sloan (hosted by Andy Sun), and the Energy Analytics Group at MIT LIDS (hosted by Audun Botterud).'
@@ -24,21 +30,6 @@
   date: "2026-12"
   featured: true
   details: 'Our paper “[Distributed AC optimal power flow: a scalable solution for large-scale problems](https://arxiv.org/abs/2503.24086)” was accepted by *IEEE Transactions on Power Systems*.'
-
-- year: 2026
-  month: Dec
-  date: "2026-12-09"
-  details: 'Invited seminar at [Illinois Institute of Technology](https://www.iit.edu/) (hosted by Minxuan Zhou) on structure-exploiting optimization for networked energy systems, scheduled for December 9.'
-
-- year: 2026
-  month: Dec
-  date: "2026-12-08"
-  details: 'Invited seminar at [Iowa State University’s Department of Electrical and Computer Engineering](https://www.iastate.edu/) (hosted by Bai Cui) on structure-exploiting optimization for networked energy systems, scheduled for December 8.'
-
-- year: 2026
-  month: Dec
-  date: "2026-12-07"
-  details: 'Invited seminar at [Argonne National Laboratory](https://www.anl.gov/aet/advanced-grid-modeling) (hosted by Feng Qiu) on structure-exploiting optimization for networked energy systems, scheduled for December 7.'
 
 - year: 2026
   month: Nov

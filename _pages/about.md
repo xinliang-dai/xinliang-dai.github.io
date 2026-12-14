@@ -8,11 +8,10 @@ redirect_from:
   - /about.html
 ---
 
-I am a Postdoctoral Research Associate in the [ZERO Lab](https://zero.lab.princeton.edu/) at Princeton University's Andlinger Center for Energy and the Environment, working with Prof. Jesse D. Jenkins. I develop computational methods that exploit problem structure for the real-time operation and long-term planning of large-scale networked energy infrastructure.
+I am currently a postdoctoral research associate in the Zero-carbon Energy systems Research and Optimization Laboratory (ZERO Lab) at Princeton University, working with Prof.~Jesse D.~Jenkins. I received my Ph.D. in February 2025 from the Department of Electrical Engineering and Information Technology at the Karlsruhe Institute of Technology (KIT) in Germany, advised by Prof.~Veit Hagenmeyer at the Institute for Automation and Applied Informatics. I previously earned an M.Sc. from KIT and a B.Sc. from Jilin University.
 
-My research combines graph-based distributed optimization, sensitivity-based dimensional reduction and network analysis, and GPU-accelerated computation. I use these methods to develop scalable power flow and AC optimal power flow algorithms, coordinate transmission and distribution systems, and accelerate generation and transmission expansion planning. A central goal is to understand when reduced models, approximations, and accelerated solutions can be trusted.
+My research develops scalable and computationally tractable optimization methods to support the reliable operation and long-term planning of energy infrastructure. My work exploits three complementary structures: (a) graph structure to expose network sparsity and organize parallel computation across interconnected systems; (b) sensitivity structure to predict how states, feasible regions, and system limits respond to parameter changes; and (c) repetitive structure to enable reuse and learning across related problems, supported by numerical correction and feasibility recovery.
 
-I received my Ph.D. in Electrical Engineering and Information Technology from the Karlsruhe Institute of Technology (KIT) in 2025, advised by Prof. Veit Hagenmeyer. I previously earned an M.Sc. from KIT and a B.Sc. from Jilin University, and studied as an exchange student at National Tsing-Hua University. My work has included research visits at Mines Paris-PSL and the University of Freiburg, as well as collaborations with TransnetBW and Hitachi Energy.
 
 ## Recent news
 
