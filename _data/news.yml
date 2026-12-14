@@ -17,19 +17,22 @@
   month: Dec
   date: "2026-12-09"
   featured: true
-  details: 'Presented work on *structure-exploiting optimization for networked energy systems* at the Center for Energy, Environmental, and Economic Systems Analysis (CEEESA) seminar at Argonne National Laboratory (hosted by Feng Qiu), the [Power Seminar](https://www.ece.iastate.edu/seminars-and-events/power-seminar-with-xinliang-dai/) at Iowa State University (hosted by Bai Cui), and the joint CS and ECE seminar at Illinois Institute of Technology (hosted by Mohammad Shahidehpour and Minxuan Zhou).'
+  details: 'Presented work at the Center for Energy, Environmental, and Economic Systems Analysis (CEEESA) seminar at Argonne National Laboratory (hosted by Feng Qiu), the [Power Seminar](https://www.ece.iastate.edu/seminars-and-events/power-seminar-with-xinliang-dai/) at Iowa State University (hosted by Bai Cui), and the joint CS and ECE seminar at Illinois Institute of Technology (hosted by Mohammad Shahidehpour and Minxuan Zhou).'
 
-- year: 2026
-  month: Dec
-  date: "2026-12"
-  featured: true
-  details: 'Invited seminars at the [Power and AI (PAI) Seminar Series at Harvard SEAS](https://pai.seas.harvard.edu/Updates.html) (hosted by Le Xie), the Sun Group at MIT Sloan (hosted by Andy Sun), and the Energy Analytics Group at MIT LIDS (hosted by Audun Botterud).'
+
 
 - year: 2026
   month: Dec
   date: "2026-12"
   featured: true
   details: 'Our paper “[Distributed AC optimal power flow: a scalable solution for large-scale problems](https://arxiv.org/abs/2503.24086)” was accepted by *IEEE Transactions on Power Systems*.'
+
+- year: 2026
+  month: Nov
+  date: "2026-11"
+  featured: true
+  details: 'Presented work at the [Power and AI (PAI) Seminar at Harvard SEAS](https://pai.seas.harvard.edu/Updates.html) (hosted by Le Xie), the Sun Group at MIT Sloan (hosted by Andy Sun), and the Energy Analytics Group at MIT LIDS (hosted by Audun Botterud).'
+
 
 - year: 2026
   month: Nov
