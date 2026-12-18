@@ -15,6 +15,14 @@
 
 - year: 2026
   month: Dec
+  date: "2026-12"
+  featured: true
+  details: |-
+    Updated [BALADIN.m](https://github.com/xinliang-dai/BALADIN.m), a MATPOWER extension for scalable distributed AC optimal power flow.<br>
+    New benchmarks demonstrate robustness to network partitioning, with convergence across all tested partitions of a 70,000-bus system, ranging from 2 to 700 regions.
+
+- year: 2026
+  month: Dec
   date: "2026-12-09"
   featured: true
   details: 'Presented work at the Center for Energy, Environmental, and Economic Systems Analysis (CEEESA) seminar at Argonne National Laboratory (hosted by Feng Qiu), the [Power Seminar](https://www.ece.iastate.edu/seminars-and-events/power-seminar-with-xinliang-dai/) at Iowa State University (hosted by Bai Cui), and the joint CS and ECE seminar at Illinois Institute of Technology (hosted by Mohammad Shahidehpour and Minxuan Zhou).'
