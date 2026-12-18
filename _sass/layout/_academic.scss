@@ -79,6 +79,12 @@ html[data-theme="dark"] {
 .news-item__date { font-size: 0.85em; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; padding-top: 0.15em; }
 .news-item__detail { min-width: 0; }
 .page__content .news-item__detail p { margin: 0; }
+.news-item__detail a[href^="https://github.com/"]::before {
+  content: "\f09b";
+  font: var(--fa-font-brands);
+  display: inline-block;
+  margin-right: 0.25em;
+}
 .page__content .news-more { margin-top: 1rem; }
 
 /* Year headings separate the archives without repeating a year on every row. */

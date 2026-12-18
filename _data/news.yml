@@ -18,8 +18,8 @@
   date: "2026-12"
   featured: true
   details: |-
-    Updated [BALADIN.m](https://github.com/xinliang-dai/BALADIN.m), a MATPOWER extension for scalable distributed AC optimal power flow.<br>
-    New benchmarks demonstrate robustness to network partitioning, with convergence across all tested partitions of a 70,000-bus system, ranging from 2 to 700 regions.
+    Released [BALADIN.m](https://github.com/xinliang-dai/BALADIN.m), a [MATPOWER](https://matpower.org/) extension for scalable distributed AC optimal power flow.<br>
+    Across 29 test systems with up to 70,000 buses, BALADIN.m converged for 201 of 216 network partitions (93%), demonstrating scalability and robustness to network partitioning. [[Benchmark]](https://xinliang-dai.github.io/BALADIN.m/convergence.html)
 
 - year: 2026
   month: Dec
